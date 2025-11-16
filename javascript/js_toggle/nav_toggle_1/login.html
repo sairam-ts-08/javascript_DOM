@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- retriving stored data from stored localStorage and then converting it to object using JSON.parse() and 
+     then we can access the value using key  -->
+
+    <div style="color: red;">login your details</div>
+    <form action="../../../../HTML/webpage/earth-main/earth-main/index.html">
+        <table>
+            <tr>
+                <td><label for="">email</label></td>
+                <td><input type="email" id="email" required></td>
+            </tr>
+            <tr>
+                <td><label for="">password</label></td>
+                <td><input type="password" id="pass" required></td>
+            </tr>
+
+            <tr>
+                <td><button type="submit" id="btn">login</button></td>
+            </tr>
+        </table>
+    </form>
+    <p id="para" style="color: white; background-color: black; width: 250px;"></p>
+
+
+    <script>
+        let a = document.getElementById("email")
+        let b = document.getElementById("pass")
+        let c = document.getElementById("btn")
+        let d = document.getElementById("para")
+
+        c.addEventListener("click",(event)=>{
+            let data2 = localStorage.getItem("userdata")
+            let data3 = JSON.parse(data2)
+
+            if(a.value==data3.email && b.value==data3.password){
+
+            }else{
+                event.preventDefault()
+                d.innerText="Data is incorrect"
+            }
+        })
+    </script>
+</body>
+
+</html>

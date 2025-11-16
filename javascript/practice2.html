@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Disable the submit button until all fields are filled</title>
+</head>
+<body>
+   <!-- Disable the submit button until all fields are filled -->
+  <form id="myForm">
+    <label for="username">Enter Name: </label>
+    <input type="text" id="username" placeholder="Enter your name"><br><br>
+
+    <label for="email">Enter Email: </label>
+    <input type="email" id="email" placeholder="Enter your email"><br><br>
+
+    <button type="submit" id="submitBtn" disabled>Submit</button>
+  </form>
+
+  <p id="message"></p>
+
+  <script>
+    const username = document.getElementById("username");
+    const email = document.getElementById("email");
+    const submitBtn = document.getElementById("submitBtn");
+    const message = document.getElementById("message");
+
+    username.addEventListener("input",()=>{
+        if (username.value!== "" && email.value!== "") {
+        submitBtn.disabled = false; // enable button
+      } else {
+        submitBtn.disabled = true; // keep disabled
+      }
+    })
+     email.addEventListener("input",()=>{
+        if (username.value!== "" && email.value!== "") {
+        submitBtn.disabled = false; // enable button
+      } else {
+        submitBtn.disabled = true; // keep disabled
+      }
+    })
+
+ 
+
+//     🔹 "Input" Event in DOM
+
+// The input event is triggered automatically every time the value of an input field changes.
+
+// That means:
+
+// *) When you type a letter → event fires.
+
+// *) When you delete a letter → event fires.
+
+// *) When you paste/cut text → event fires.
+
+// 👉 You don’t need to press any button.
+// The event is tied directly to the action of typing or changing the input.
+    
+  </script>
+</body>
+</html>

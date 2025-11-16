@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+                     <!-- Clipboard Events(copy,cut,paste) -->
+
+    <p id="copyBox">Copy this text </p>
+    <p id="copyMsg"></p>
+
+    <script>
+        const a = document.getElementById("copyBox");
+        const b = document.getElementById("copyMsg");
+
+        //copy
+        a.addEventListener("copy", () => {
+            b.textContent = "✋ You copied the text!";
+        });
+
+        //cut
+        a.addEventListener("cut", () => {
+            b.textContent = "✂️ You cut the text!";
+        });
+
+        //paste
+        a.addEventListener("paste", () => {
+            b.textContent = "📋 You pasted text!";
+        });
+
+    </script>
+
+</body>
+
+</html>

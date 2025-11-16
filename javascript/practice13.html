@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Implement a function to show an alert and then disable a button after clicking. -->
+    
+   
+    <button id="btn">click</button>
+
+
+    <script>
+       let a = document.getElementById("btn")
+
+        a.addEventListener("click",()=>{
+            alert("hello button will be disabled after a click")
+            a.disabled= true
+        })
+
+    </script>
+</body>
+</html>

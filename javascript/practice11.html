@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Add an image upload field - preview selected image in <img> tag before submit. -->
+<input type="file" accept="image/*" id="image">
+<img id="img" width="200">
+
+
+<script>
+  let a = document.getElementById("image");
+  let b = document.getElementById("img");
+
+  a.addEventListener("input", () => { 
+ 
+    
+      b.src = URL.createObjectURL(a.files[0]); // create a temporary link to the image
+    
+  });
+
+
+
+
+
+
+
+  //1) the files will be stored like 
+
+     // files=[file1,file2,file3......]  ------> uploded files will be stored in this formet 
+
+     // so that we are using (files[1] or files[1].....)
+
+
+  //2) to create temporary URL , the syntax is
+
+     // -----> URL.createObjectURL(array of object data (or) Data) <-------- create temporary URL for the file given inside the bracket
+
+  // 3) Why we are using this temporary URL?
+
+    // *) No server needed
+
+    // *) No internet upload
+
+    // *) Just shows the file immediately in your <img> tag or other elements.
+    
+</script>
+
+     </script>
+
+</body>
+</html>

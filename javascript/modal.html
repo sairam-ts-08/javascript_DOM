@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @keyframes modal {
+            0%{
+                transform: translateY(-200px);
+                
+            }
+            100%{
+                transform: translateY(0px);
+                
+            }
+        }
+
+        #button:hover {
+            background-color: red !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <button id="btn1" style="cursor: pointer;border-radius: 20px;width: 100px;height: 30px;">login</button>
+
+    <div style=" box-shadow: 1px 1px 5px grey; width: fit-content;padding-right: 10px;padding-left: 10px;position: relative;display: none;z-index: 1000;position: absolute; top: 15px;left: 40%;background-color: white;animation: modal 0.5s ease-out 1;" id="modal">
+        <div style="color: red;text-align: center;font-size: larger;padding: 10px;">Enter your details</div>
+        <button style="color: white; background-color: rgb(242, 76, 76);border: none;position: absolute;right: 10px;top: 11px;cursor: pointer;" id="button">X</button>
+        <form action="login.html">
+            <table>
+                <tr>
+                    <td><label for="">name</label></td>
+                    <td><input type="text" id="name" required placeholder="Enter Name"></td>
+                </tr>
+                <tr>
+                    <td><label for="">email</label></td>
+                    <td><input type="email" id="email" required placeholder="Enter Email"></td>
+                </tr>
+                <tr>
+                    <td><label for="">password</label></td>
+                    <td><input type="password" id="pass" required placeholder="Enter Password"></td>
+                </tr>
+                <tr>
+                    <td><label for="">number</label></td>
+                    <td><input type="number" id="num" required placeholder="Enter Number"></td>
+                </tr>
+            </table>
+
+            <div style="text-align: center;">
+                <button type="submit" id="btn" style="width: 100%;margin-bottom: 10px;margin-top: 10px;padding: 5px; cursor: pointer;">register</button>
+            </div>
+        </form>
+    </div>
+    <div>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Molestias harum, adipisci modi ullam quasi 
+        repellat error reiciendis sed, molestiae ipsum ducimus 
+        commodi voluptatibus magnam incidunt, qui itaque asperiores numquam ea!Lorem
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae eos officiis, quae pariatur 
+        error at est veritatis facere vero qui quibusdam 
+        eum ex iusto labore nisi autem a id ipsum.
+    </div>
+
+
+
+    <script>
+        let a = document.getElementById("btn1")
+        let b = document.getElementById("modal")
+        let c = document.getElementById("button")
+
+        a.addEventListener("click",()=>{
+            if(b.style.display == "none"){
+                b.style.display = "block"
+            }
+        })
+
+        c.addEventListener("click",()=>{
+            if(b.style.display == "block"){
+
+                b.style.display="none"
+            }
+        })
+
+    </script>
+</body>
+
+</html>

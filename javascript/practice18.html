@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .page1 {
+            color: red;
+        }
+
+        .page4{
+            color: black;
+        }
+    </style>
+</head>
+
+<body style="height: 200vh;">
+
+    <p id="one" style="height: 100vh;">1</p>
+    <p id="two" style="height: 100vh;">2</p>
+    <p id="three" style="height: 100vh;">3</p>
+
+
+
+    <script>
+        let a = document.getElementById("one")
+        let b = document.getElementById("two")
+        let c = document.getElementById("three")
+
+
+        window.addEventListener("scroll", () => {
+            if (a.innerText == 1) {
+                a.classList.add("page1")
+            }
+        })
+
+        window.addEventListener("scroll", () => {
+            if (b.innerText == 2) {
+                b.classList.add("page1")
+                a.classList.add("page4")
+            }
+        })
+
+        window.addEventListener("scroll", () => {
+            if (c.innerText == 3) {
+                c.classList.add("page1")
+                a.classList.add("page4")
+                b.classList.add("page4")
+            }
+        })
+    </script>
+</body>
+
+</html>

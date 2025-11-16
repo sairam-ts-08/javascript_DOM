@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- <div>
+        <span id="line" style="background-color: black; color: white;display: inline;"> hi this ia sai </span>
+        <br>
+        <button id="para">hide</button><br><br>
+    </div>
+
+    <div>
+        <img src="2.jpg" alt="" id="imgage" style="display: inline-block;"><br>
+        <button id="change" type="submit">Change</button>
+    </div> -->
+
+    <div>
+        <form action="../../HTML/webpage/earth-main/earth-main/index.html">
+        <select name="" id="hello" >
+            <option value="" >select</option>
+            <option value="sai">sai</option>
+            <option value="ram">ram</option>
+            <option value="rithika">rithika</option>
+            <option value="saathu">saathu</option>
+            
+        </select>
+        <button type="submit" id="btn">submit</button>
+        <p id="error"></p>
+        </form>
+    </div>
+    
+    <script>
+
+        let z=document.getElementById("hello")
+        let l=document.getElementById("btn")
+        let m=document.getElementById("error")
+        
+        l.addEventListener("click",(event)=>{
+            
+            if(z.value===""){
+                event.preventDefault()
+                m.innerText="invalid data, pls select some-thing";
+                m.style.color="red"
+                m.style.fontSize="15px"
+                m.style.position="relative"
+                m.style.bottom="15px"
+                
+
+            }else{
+                m.innerText="valid data";
+                m.style.color="green"
+                m.style.fontSize="15px"
+                m.style.position="relative"
+                m.style.bottom="15px"
+                //alert(z.value)
+                //event.target.form.submit()
+            }
+        
+        })
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        // const c= document.getElementById("imgage")
+        // const d= document.getElementById("change")
+        // d.addEventListener("click",()=>{
+        //     //c.src="3.jpg"
+        //     if(c.style.display==="inline-block"){
+        //         c.src="3.jpg"
+        //         c.style.display="inline"
+        //         d.innerText="Old"
+        //     }else{
+        //         c.src="2.jpg"
+        //         c.style.display="inline-block"
+        //         d.innerText="Change"
+        //     }
+        // })
+//---------------------------------------------------------------------------------------------------------------------------------------------//
+        
+// const a = document.getElementById("para")
+//         const b = document.getElementById("line")
+//         // b.style.width="500px"
+//         // console.log(b.style.width)
+
+//         a.addEventListener('click', () => {
+//             if (b.style.display === "inline") {
+//                 b.style.display = "none"
+//                 a.innerText = "show"
+
+//             } else {
+//                 b.style.display = "inline"
+//                 a.innerText = "hide"
+//             }
+//         })
+
+//--------------------------------------------------------------------------------------------------------------------------------------------//
+
+    </script>
+
+</body>
+
+
+</html>

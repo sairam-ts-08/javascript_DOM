@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 15. Create a form where marks of 3 subjects are entered - calculate total & average dynamically. -->
+     <form action="">
+        <label for="">maths</label><input type="number" required id="maths">
+        <label for="">science</label><input type="number" required id="science">
+        <label for="">social</label><input type="number" required id="social">
+
+        
+     </form>
+     <button type="" id="btn1">addition</button><button type="" id="btn2">average</button>
+     <br><br>
+     <span>answer = </span> <span id="input"></span>
+
+
+
+     <script>
+        let a=document.getElementById("maths")
+        let b=document.getElementById("science")
+        let c=document.getElementById("social")
+        let d=document.getElementById("btn1")
+        let e=document.getElementById("btn2")
+        let f=document.getElementById("input")
+
+        d.addEventListener("click",()=>{
+            let total=( Number(a.value) + Number(b.value)  + Number(c.value))
+            f.innerText=total
+        })
+
+        e.addEventListener("click",()=>{
+            let avg= (Number(a.value) + Number(b.value)  + Number(c.value) )/3
+            f.innerText=avg
+
+        })
+     </script>
+
+</body>
+</html>

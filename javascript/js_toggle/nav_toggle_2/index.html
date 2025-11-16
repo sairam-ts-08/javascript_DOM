@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .nav{
+            display: flex;
+            justify-content: space-around;
+            background-color: black;
+            height: 40px;
+            align-items: center;
+        }
+        .nav a{
+            color: white;
+            text-decoration: none;
+        }
+        #btn{
+            display: none;
+            height: 30px;
+            width: 30px;
+        }
+
+        /* @media (max-width:2500px){
+            .nav{
+                display: flex;
+            }
+        } */
+        @media (max-width:750px){
+            .nav{
+                width: fit-content;
+                display: flex;
+                gap: 40px;
+                border-radius: 10px;
+                padding: 5px 5px;
+                position: absolute;
+                top: 45px;
+                left: 20px;
+                display: none;
+                
+
+            }
+
+
+            #btn{
+                display: block;
+            }
+        }
+        .tap{
+            display: flex;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="nav" id="nav1" >
+        <a href="login.html">login</a>
+        <a href="register.html">rigister</a>
+        <a href="">home</a>
+
+    </div>
+
+    <button id="btn">☰</button>
+
+
+    <script>
+        let a = document.getElementById("btn")
+        let b = document.getElementById("nav1")
+
+        a.addEventListener("click",()=>{
+            b.classList.toggle("tap")
+        })
+    </script>
+</body>
+</html>

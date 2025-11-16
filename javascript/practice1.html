@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="justify-content: center;display: flex;margin-top: 200px;gap: 6px;">
+     <button id="btn1" style="width: 25px;height: 25px;">-</button> 
+     <span id="numb"> </span> 
+     <button id="btn2" style="width: 25px;height: 25px;">+</button>     
+    </div>
+     
+
+
+
+    <script>
+       {
+        let x=document.getElementById("numb")
+        let y=document.getElementById("btn2")
+        let a=0;
+        let c;
+        let e;
+        y.addEventListener("click", ()=>{
+            c = a + 1
+            a=c
+            x.innerText = c
+        })
+        let z=document.getElementById("btn1")
+        z.addEventListener("click",()=>{
+            if(c>0){
+            e = c - 1
+            c=e
+            a=e
+            x.innerText = e
+            }
+            
+        })
+        }
+    </script>
+</body>
+</html>

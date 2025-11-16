@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .toggle1 {
+            display: flex;
+            justify-content: space-between;
+            background-color: black;
+            height: 40px;
+            align-items: center;
+
+        }
+
+        .toggle1 a {
+            color: white;
+            text-decoration: none;
+            padding-left: 5px;
+            padding-right: 5px;
+        }
+
+        .toggle2 {
+            display: flex;
+            gap: 25px;
+            background-color: black;
+            /* margin-top: 5px; */
+            width: fit-content;
+            position: absolute;
+            top: 40px;
+            left: 20px;
+            height: 35px;
+            align-items: center;
+            border-radius: 10px;
+        }
+
+        .toggle2 a {
+            text-decoration: none;
+            color: white;
+            padding-left: 5px;
+            padding-right: 5px;
+
+        }
+
+        @media (max-width:2500px){
+            #btn{
+                display: none;
+            }
+
+        }
+
+        @media (max-width:700px){
+            #btn{
+                display: block;
+            }
+            .toggle1{
+                display: none;
+            }
+            
+        }
+    </style>
+</head>
+
+<body>
+    <div class="toggle1">
+        <a href="#">home</a>
+        <a href="login.html">login</a>
+        <a href="register.html">register</a>
+    </div>
+
+    <div class="nav2">
+        <button id="btn" style="width: 27px;height: 25px;">☰</button>
+
+        <div class="toggle2" id="nav" style="display: none;">
+            <a href="#">home</a>
+            <a href="login.html">login</a>
+            <a href="register.html">register</a>
+        </div>
+
+        
+    </div>
+
+
+
+    <script>
+        let a = document.getElementById("btn")
+        let b = document.getElementById("nav")
+
+        a.addEventListener("click",()=>{
+            if(b.style.display == "none"){
+                b.style.display = "flex"
+                a.innerText="X"
+
+            }else if (b.style.display == "flex"){
+                b.style.display = "none"
+                a.innerText="☰"
+
+
+            }
+        })
+    </script>
+</body>
+
+</html>

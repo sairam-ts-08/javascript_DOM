@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Live preview: As user types name, show it in a heading below. -->
+
+
+    
+    <form action="">
+        <input type="text" id="text">
+
+    </form>
+    <p id="text_box"></p>
+
+
+
+
+    <script>
+        let a=document.getElementById("text_box")
+        let b=document.getElementById("text")
+
+        b.addEventListener("input",()=>{
+            a.innerText=b.value
+        })
+    </script>
+</body>
+</html>

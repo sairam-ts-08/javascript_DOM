@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 9. Form with password and confirm password - show error if mismatch. -->
+
+
+
+
+    <form action="">
+        <label for="">enter password</label> <input type="password" id="pass"><br> <br>
+        <label for="">RE-enter password</label> <input type="password" id="repass"> <br><br>
+        <p id="para" style="font-size: 12ps;"></p>
+        <button type="submit" id="submit" disabled>submit</button>
+
+    </form>
+
+
+
+    <script>
+        let a=document.getElementById("pass")
+        let b=document.getElementById("repass")
+        let c=document.getElementById("submit")
+        let d=document.getElementById("para")
+
+        b.addEventListener("input",(event)=>{
+            if(a.value!==b.value){
+                d.innerText="password dosent match"
+                d.style.color="red"
+                c.disabled=true
+            }else{
+                d.innerText="password matched"
+                d.style.color="green"
+                c.disabled=false
+            }
+        })
+
+        c.addEventListener("click",()=>{
+            if(a.value!==b.value){
+                event.preventDefault()
+                //c.disabled=true
+            }else{
+                //c.disabled=false
+            }
+        })
+
+    </script>
+</body>
+</html>

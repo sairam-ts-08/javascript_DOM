@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- to find sum of the series till we get single value -->
+
+
+    <h1>sums</h1>
+
+    <script>
+        let a = [10, 23, 11]
+        let f = a.length
+        let d = ""
+
+        for (i = 0; i < 100; i++) {
+            let b = 0
+            if (f > 1) {
+                for (j = 0; j < f; j++) {
+                    let c = b + Number(a[j])
+                    b = c
+
+                }
+                d = JSON.stringify(b)
+                a = d
+                f = d.length
+                
+                console.log(b)
+            }
+        }
+
+
+
+    </script>
+</body>
+
+</html>

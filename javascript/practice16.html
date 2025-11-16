@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Keyboard Events Example</title>
+    <style>
+        input {
+            padding: 10px;
+            font-size: 18px;
+            border-radius: 5px;
+            border: 2px solid #00aaff;
+        }
+
+        p {
+            font-family: Arial;
+            font-size: 18px;
+            color: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+             <!-- Keyboard Events (keydown,keyup) -->
+    
+    <input type="text" id="text" placeholder="Start typing..">
+    <p id="msg"></p>
+
+    <script>
+        const a = document.getElementById("text");
+        const b = document.getElementById("msg");
+
+        //keydown
+        a.addEventListener("keydown", () => {
+            b.innerText = "key is down"
+        });
+
+        //keyup
+        a.addEventListener("keyup", () => {
+            b.textContent = "key is up";
+        });
+
+
+    </script>
+
+</body>
+
+</html>

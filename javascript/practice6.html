@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- 12. Build a login form - if wrong password entered 3 times, disable submit button -->
+    <form action="">
+        <label for="">EMAIL</label>
+        <input type="email"  id="email">
+        <label for="">PASSWORD</label>
+        <input type="password"  id="password">
+        <button type="submit" id="btn" disabled>submil</button><br>
+        <a id="incrt"></a><span id="error"></span>
+    </form>
+
+
+    <script>
+        let a=document.getElementById("email")
+        let b=document.getElementById("password")
+        let c=document.getElementById("btn")
+        let z=document.getElementById("error")
+        let n=document.getElementById("incrt")
+        let e = 0
+
+//for disable and enable of button when input is not given....
+        a.addEventListener("input",()=>{
+            if(a.value==""  || b.value==""){
+                c.disabled=true
+            }else{
+               c.disabled=false  
+            }
+        })
+        b.addEventListener("input",()=>{
+            if(a.value==""  || b.value==""){
+                c.disabled=true
+            }else{
+               c.disabled=false  
+            }
+        })
+
+
+// disablining button after 3 chance (or) 3 attemps (or) 3 click....
+        c.addEventListener("click",(event)=>{
+
+            if(b.value=="sairam"){
+
+            }else{
+                event.preventDefault()
+                let d=e + 1
+                e=d
+                n.innerText="incorrect password "
+                n.style.color="red"
+                z.innerText=3-e+ " Chance left"
+                z.style.color="red"
+                if(e==3){
+                    c.disabled=true
+                }
+          
+            }
+        })
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Form submit should add entered data into a table dynamically. -->
+
+    <form action="">
+        <label for="">name: </label><input type="text" id="name">
+        <label for="">age: </label><input type="number" id="age">
+        <label for="">email: </label><input type="email" id="email"> 
+        <button  id="btn" type="submit" >click</button>
+    </form>
+    
+     <br><br>
+    <table border="1">
+        <tr>
+            <th>name</th><th>age</th><th>email</th>
+        </tr>
+
+        <tr>
+            <td id="nam"></td><td id="ag"></td><td id="emm"></td>
+        </tr>
+
+    </table>
+
+
+
+
+    <script>
+        let a=document.getElementById("name")
+        let b=document.getElementById("age")
+        let c=document.getElementById("email")
+        let d=document.getElementById("btn")
+        let e=document.getElementById("nam")
+        let f=document.getElementById("ag")
+        let g=document.getElementById("emm")
+                
+
+
+        d.addEventListener("click",(event)=>{
+                if(a.value=="" || b.value==""  || c.value==""){
+                    event.preventDefault()
+                }else{
+                    event.preventDefault()
+                    e.innerText=a.value
+                    f.innerText=b.value
+                    g.innerText=c.value
+                }
+        })
+    </script>
+</body>
+</html>

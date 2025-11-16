@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- On clicking a button, create a new div box with random color each time -->
+
+    <div id="box">
+
+    </div>
+    <button id="btn">change</button>
+
+
+    <script>
+        let a=document.getElementById("box")
+        let b=document.getElementById("btn")
+        let c=0
+        let e=0
+        let g=0
+        b.addEventListener("click",()=>{
+            a.style.width="200px"
+            a.style.height="200px"
+
+            let d=7+c
+            c=d
+
+            let f=e+3
+            e=f
+            
+            let h=10+g
+            g=h
+
+            a.style.backgroundColor = `rgb(${c % 200}, ${e % 200}, ${g % 200})`; //template literal
+           
+        })
+    </script>
+</body>
+</html>

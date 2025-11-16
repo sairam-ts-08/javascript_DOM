@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- 13. Dropdown with countries - on selection, show respective flag image using DOM. -->
+    <form action="">
+        <select name="" id="select" required>
+            <option value="" disabled selected>select</option>
+            <option value="india">india</option>
+            <option value="china">china</option>
+            <option value="russia">russia</option>
+        </select>
+        <button type="submit" id="btn">submit</button><br>
+        <img src="" alt="" id="image">
+    </form>
+
+
+
+    <script>
+        let a=document.getElementById("select")
+        let b=document.getElementById("btn")
+        let c=document.getElementById("image")
+        b.addEventListener("click",(event)=>{
+            if(a.value=="india"){
+                event.preventDefault()
+                c.src="india.jpg"
+            }else if(a.value=="china"){
+                event.preventDefault()
+                c.src="china.jpg"
+                
+            }else if(a.value=="russia"){
+                event.preventDefault()
+                c.src="russia.jpg"
+            }
+        })
+    </script>
+</body>
+
+</html>
